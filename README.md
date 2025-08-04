@@ -25,7 +25,7 @@
 #### 🎁 BackMeUp – Donation Platform
 > 💳 Stripe-powered donation system with name/message support. Real-time payments dashboard.
 
-#### 🔗 MiniLink – URL Shortener *(Coming Soon)*
+#### 🔗 [MiniLink – URL Shortener](https://minilink-beta.vercel.app)
 > ✂️ No-login, minimalistic link shortener. Built with Next.js 15 + MongoDB Atlas.
 
 ---
